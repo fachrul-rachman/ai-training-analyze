@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+service-account*.json
+*-service-account*.json
+ai-coach-review-training-d5767dfe130c.json
+
+# Runtime temp files
+tmp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# AI/transcription debug artifacts
+ai-debug/
+transcript-cache/
+
+# Coverage and test output
+coverage/
+.nyc_output/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+docs/
+contoh_output/
